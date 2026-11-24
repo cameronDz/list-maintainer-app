@@ -1,7 +1,7 @@
 [
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "744c805a-0e12-4adc-945a-8b3397f28e52",
         "mediaFormat": "MOVIE__BLUERAY",
         "notes": "(2009)",
@@ -190,7 +190,7 @@
     },
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "76b2739a-6f31-4239-875a-2c1ffe0a2c05",
         "mediaFormat": "MOVIE__DVD",
         "notes": "Collector's Edition",
