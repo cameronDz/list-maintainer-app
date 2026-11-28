@@ -1,7 +1,25 @@
 [
     {
         "author": "",
-        "hasConsumed": true,
+        "hasConsumed": false,
+        "id": "8bda3efd-1895-420e-afbf-1ea60cf1b210",
+        "mediaFormat": "MOVIE__BLUERAY",
+        "notes": "",
+        "priority": 0,
+        "title": "Equals"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "cee03d0f-a506-440f-bd8c-1bbd08114c7b",
+        "mediaFormat": "MOVIE__BLUERAY",
+        "notes": "(2009)",
+        "priority": 0,
+        "title": "Catwoman"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
         "id": "744c805a-0e12-4adc-945a-8b3397f28e52",
         "mediaFormat": "MOVIE__BLUERAY",
         "notes": "(2009)",
@@ -181,7 +199,7 @@
     },
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "0fcac48c-054b-4c4c-9309-a67b89d03a17",
         "mediaFormat": "MOVIE__BLUERAY",
         "notes": "(2025)",
@@ -190,7 +208,7 @@
     },
     {
         "author": "",
-        "hasConsumed": true,
+        "hasConsumed": false,
         "id": "76b2739a-6f31-4239-875a-2c1ffe0a2c05",
         "mediaFormat": "MOVIE__DVD",
         "notes": "Collector's Edition",
@@ -289,7 +307,7 @@
     },
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "1b9defa0-a420-4cd3-8041-0a9221a7c474",
         "mediaFormat": "MOVIE__DVD",
         "notes": "2-Movie Collection",
@@ -631,7 +649,7 @@
     },
     {
         "author": "William Gibson",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "d78f8e92-28b6-425d-9f00-be2877a0a8cd",
         "mediaFormat": "BOOK__PAPERBACK",
         "notes": "",
@@ -6175,7 +6193,7 @@
     },
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "be794212-3ead-40ac-a2a9-74b7b95a7f16",
         "mediaFormat": "MOVIE__BLUERAY",
         "priority": 0,
@@ -14907,9 +14925,9 @@
         "author": "",
         "hasConsumed": false,
         "id": "5d406956-ceb8-423d-98b4-80ec31bff0d2",
-        "mediaFormat": "WISH_LIST__MOVIE",
-        "priority": 0,
+        "mediaFormat": "MOVIE__BLUERAY_DVD_COMBO",
         "notes": "",
+        "priority": 0,
         "title": "The Grey"
     },
     {
