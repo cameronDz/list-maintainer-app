@@ -13800,8 +13800,8 @@
         "author": "Homer",
         "hasConsumed": false,
         "id": "24bfc163-7f75-4278-ab4f-2a9cf10deb80",
-        "mediaFormat": "WISH_LIST__BOOK",
-        "notes": "",
+        "mediaFormat": "BOOK__PAPERBACK",
+        "notes": "(Translated by Samuel Butler)",
         "priority": 100,
         "title": "Odyssey"
     },
