@@ -2,6 +2,33 @@
     {
         "author": "",
         "hasConsumed": false,
+        "id": "392d3bc2-fe2c-408a-900c-8446a2b5fff4",
+        "mediaFormat": "MOVIE__BLUERAY",
+        "notes": "",
+        "priority": 0,
+        "title": "Josie"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "b33e167a-21ce-4657-b347-8c493524f356",
+        "mediaFormat": "MOVIE__BLUERAY_DVD_COMBO",
+        "notes": "",
+        "priority": 0,
+        "title": "Dark Crimes"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "2714abd4-68eb-4dc4-b305-432002900afa",
+        "mediaFormat": "MOVIE__BLUERAY",
+        "notes": "",
+        "priority": 0,
+        "title": "Ironclad"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
         "id": "a3f8d0a6-7aa6-45ab-a002-98e4162bb40d",
         "mediaFormat": "MOVIE__DVD",
         "notes": "(The Bourne Complete Collection)",
@@ -15060,9 +15087,9 @@
         "author": "",
         "hasConsumed": false,
         "id": "5e23a7e9-eb9a-4d8d-93e3-817e438ff068",
-        "mediaFormat": "WISH_LIST__MOVIE",
-        "priority": 0,
+        "mediaFormat": "MOVIE__BLUERAY_DVD_COMBO",
         "notes": "",
+        "priority": 0,
         "title": "The Judge"
     },
     {
