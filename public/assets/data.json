@@ -73,7 +73,7 @@
     },
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "8bda3efd-1895-420e-afbf-1ea60cf1b210",
         "mediaFormat": "MOVIE__BLUERAY",
         "notes": "",
@@ -370,7 +370,7 @@
     },
     {
         "author": "",
-        "hasConsumed": false,
+        "hasConsumed": true,
         "id": "a6d6efc3-3dc5-4fcd-9a8c-931a0cc4848a",
         "mediaFormat": "MOVIE__DVD",
         "notes": "2-Movie Collection",
