@@ -16,7 +16,7 @@ const RandomMovieButtonComponent = ({ items = [] }: { items: MediaItem[] }) => {
   );
 
   const handleClick = () => {
-    const randomIndex = Math.floor(Math.random() * (moviesToWatch.length + 1));
+    const randomIndex = Math.floor(Math.random() * moviesToWatch.length);
     const { mediaFormat, notes, title } = moviesToWatch[randomIndex];
     const messageOne = `Movie: ${title}`;
     const messageTwo = notes ? `, ${notes}` : "";

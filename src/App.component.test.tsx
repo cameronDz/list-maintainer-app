@@ -8,7 +8,8 @@ globalThis.fetch = mockFetch;
 
 describe("app tests", () => {
   beforeEach(() => {
-    mockFetch.mockClear();
+    mockFetch.mockReset();
+    mockFetch.mockResolvedValue({ json: () => Promise.resolve([]) });
   });
 
   it("has add item button", () => {
