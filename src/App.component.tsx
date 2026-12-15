@@ -20,13 +20,10 @@ function AppComponent() {
   const [videoGameFilter, setVideoGameFilter] = useState<VideoGameFormat | "">("");
 
   useEffect(() => {
-    try {
-    fetch("assets/data.json")
+    fetch(`${import.meta.env.BASE_URL}assets/data.json`)
       .then((response) => response.json())
-      .then((data: MediaItem[]) => setItems(data));
-    } catch (_err) {
-      // ignored
-    }
+      .then((data: MediaItem[]) => setItems(data))
+      .catch((error) => console.error("Failed to load initial data:", error));
   }, []);
 
   const handleSubmit = (item: MediaItem) => {

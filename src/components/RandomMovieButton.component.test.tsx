@@ -1,5 +1,5 @@
 import { fireEvent, render, screen } from "@testing-library/react";
-import { afterEach, vi } from "vitest";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { MediaFormat } from "../App.constants";
 import { MediaItem } from "../App.types";
 import RandomMovieButtonComponent from "./RandomMovieButton.component";

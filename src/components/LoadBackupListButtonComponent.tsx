@@ -5,7 +5,7 @@ type LoadBackupListButtonProps = { onLoad: (data: MediaItem[]) => void };
 const LoadBackupListButtonComponent = ({ onLoad }: LoadBackupListButtonProps) => {
   const handleLoadBackup = async () => {
     try {
-      const response = await fetch('/assets/data.json');
+      const response = await fetch(`${import.meta.env.BASE_URL}assets/data.json`);
       const backupListData = await response.json();
       onLoad(backupListData as MediaItem[]);
     } catch (error) {
