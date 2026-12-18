@@ -2,6 +2,33 @@
     {
         "author": "",
         "hasConsumed": false,
+        "id": "c2f6d858-47ca-46c1-a9f4-2c5c5bd13fdd",
+        "mediaFormat": "VIDEO_GAME__PS2",
+        "notes": "",
+        "priority": 0,
+        "title": "Arc the Lad: End of Darkness"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "e5b1dcb0-e041-4533-b2de-ddcde16a5d14",
+        "mediaFormat": "VIDEO_GAME__PS2",
+        "notes": "",
+        "priority": 0,
+        "title": "Phantom Brave"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "7970a167-e494-417a-a9b3-9112d5069915",
+        "mediaFormat": "MOVIE__BLUERAY",
+        "notes": "",
+        "priority": 0,
+        "title": "Spider-Man: Brand New Day"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
         "id": "392d3bc2-fe2c-408a-900c-8446a2b5fff4",
         "mediaFormat": "MOVIE__BLUERAY",
         "notes": "",
