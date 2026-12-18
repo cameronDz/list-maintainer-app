@@ -55,6 +55,11 @@ Renaming an enum value breaks existing data and saved downloads.
 - Commit messages are short and lowercase, matching the history (e.g. `fix random movie index`).
 - `.github/workflows/deploy.yml` runs tests + build and deploys to GitHub Pages on every push to `master`.
 
+## Backlog
+
+Planned work is tracked in `BACKLOG.md`, not GitHub issues. When a PR completes a backlog item, tick it in
+the same PR. Add newly found problems there instead of fixing them on the side.
+
 ## Gotchas
 
 - **"BLUERAY" spelling** is baked into `MediaFormat` values and stored data. Don't "fix" it.
