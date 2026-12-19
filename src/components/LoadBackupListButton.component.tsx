@@ -2,7 +2,7 @@ import { MediaItem } from "../App.types";
 
 type LoadBackupListButtonProps = { onLoad: (data: MediaItem[]) => void };
 
-const LoadBackupListButtonComponent = ({ onLoad }: LoadBackupListButtonProps) => {
+const LoadBackupListButton = ({ onLoad }: LoadBackupListButtonProps) => {
   const handleLoadBackup = async () => {
     try {
       const response = await fetch(`${import.meta.env.BASE_URL}assets/data.json`);
@@ -20,4 +20,4 @@ const LoadBackupListButtonComponent = ({ onLoad }: LoadBackupListButtonProps) =>
   );
 };
 
-export default LoadBackupListButtonComponent;
+export default LoadBackupListButton;

@@ -52,7 +52,12 @@ const MediaItemRowComponent = ({
       <div className="MediaItemRow-content">
         <div className="MediaItemRow-title-top-row">
           {!itemMediaFormat.startsWith("WISH_LIST") && (
-            <input checked={itemHasConsumed} onChange={onChangeConsumed} type="checkbox" />
+            <input
+              aria-label={`Mark ${itemTitle} as consumed`}
+              checked={itemHasConsumed}
+              onChange={onChangeConsumed}
+              type="checkbox"
+            />
           )}
           <span className="MediaItemRow-type">{mediaFormatMapper(itemMediaFormat)}</span>
           <strong className="MediaItemRow-title">{itemTitle}</strong>
