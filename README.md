@@ -20,7 +20,7 @@ You will also see any lint errors in the console.
 
 ### `pnpm test`
 
-Launches the test runner in interactive watch mode.\
+Runs the tests once. Use `pnpm test:watch` for interactive watch mode.\
 See the [Vitest documentation](https://vitest.dev/) for more information.
 
 ### `pnpm build`

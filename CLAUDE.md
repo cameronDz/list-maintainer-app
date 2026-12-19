@@ -9,8 +9,9 @@ with Vite, deployed to GitHub Pages at https://cameronDz.github.io/list-maintain
 
 - `pnpm install`: pnpm only (enforced by `preinstall` + `.npmrc engine-strict`). Node 20/22/24.
 - `pnpm dev`: dev server on http://localhost:3000
-- `pnpm test -- --run`: run tests once (plain `pnpm test` starts watch mode). This is what CI runs.
-- `pnpm test -- --run src/App.component.test.tsx`: run a single file; add `-t "name"` for a single test
+- `pnpm test`: run tests once (`vitest run`). This is what CI runs. `pnpm test:watch` for watch mode.
+- `pnpm test src/App.component.test.tsx`: run a single file; add `-t "name"` for a single test. Don't put a
+  `--` before the arguments: pnpm passes it through to vitest, which then ignores everything after it.
 - `pnpm lint` / `pnpm lint:fix`
 - `pnpm build`: `tsc -b && vite build` into `build/`. Run it before opening a PR; it is the type check.
 
@@ -69,5 +70,4 @@ the same PR. Add newly found problems there instead of fixing them on the side.
 - **`window.alert`/`confirm`** handle duplicate warnings, delete confirmation and the random-movie pick.
   Stub them in tests.
 - The CI workflow also runs on `pull_request`, including its deploy steps.
-- `README.md` is partly stale (Node/pnpm versions). `package.json` `engines` is the source of truth.
-- `tsconfig.tsbuildinfo` is tracked in git. Don't commit changes to it.
+- `package.json` `engines` is the source of truth for Node/pnpm versions, not `README.md`.
