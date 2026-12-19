@@ -17,7 +17,7 @@ const DropDownMediaFormatComponent = ({
     <Fragment>
       <select id="media-type-select" name="mediaType" onChange={handleChange} value={mediaFormat}>
         <option value="" disabled>
-          Choose media fromat
+          Choose media format
         </option>
         <Fragment>
           {Object.values(MediaFormat).map((value) => {

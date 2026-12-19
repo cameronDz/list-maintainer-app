@@ -1,5 +1,5 @@
 import { Fragment, useEffect, useState } from "react";
-import LoadBackupListButtonComponent from "./components/LoadBackupListButtonComponent";
+import LoadBackupListButton from "./components/LoadBackupListButton.component";
 import MediaItemInputComponent from "./components/MediaItemInput.component";
 import MediaItemRowComponent from "./components/MediaItemRow.component";
 import RandomMovieButtonComponent from "./components/RandomMovieButton.component";
@@ -247,7 +247,7 @@ function AppComponent() {
         <div className="App-upload-area">
           <p>No list loaded. Upload a saved JSON file or load the backup.</p>
           <UploadListInputComponent onUpload={(uploadedItems) => setItems(uploadedItems)} />
-          <LoadBackupListButtonComponent onLoad={(uploadedItems) => setItems(uploadedItems)} />
+          <LoadBackupListButton onLoad={(uploadedItems) => setItems(uploadedItems)} />
         </div>
       )}
       <div className="App-form-section">

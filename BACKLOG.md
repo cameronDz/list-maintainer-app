@@ -13,8 +13,8 @@ Work not yet started for list-maintainer-app. Each group is ordered by rough pri
 - [ ] Stop CI deploying on `pull_request`: PRs should only test and build; deploy steps run only on pushes to `master`.
 - [ ] Pin pnpm in CI to the `packageManager` version (not `version: latest`) and install with
       `pnpm install --frozen-lockfile`.
-- [ ] Stop tracking `tsconfig.tsbuildinfo` and add it to `.gitignore`.
-- [ ] Move `@types/react`, `@types/react-dom`, `prettier`, `eslint-config-prettier` and
+- [x] Stop tracking `tsconfig.tsbuildinfo` and add it to `.gitignore`.
+- [x] Move `@types/react`, `@types/react-dom`, `prettier`, `eslint-config-prettier` and
       `eslint-plugin-prettier` from `dependencies` to `devDependencies`.
 - [ ] Upgrade `@testing-library/react` (13 → 16) to remove the `ReactDOMTestUtils.act` deprecation warning.
 
@@ -32,7 +32,7 @@ Work not yet started for list-maintainer-app. Each group is ordered by rough pri
       `mediaFormatMapper`. Also decide whether VHS should be included.
 - [ ] "Load Backup List" only appears when the list is empty, and the app loads `data.json` at startup, so
       it's rarely visible. Decide whether it should always be available.
-- [ ] Typo in `DropDownMediaFormat.component.tsx`: "Choose media fromat".
+- [x] Typo in `DropDownMediaFormat.component.tsx`: "Choose media fromat".
 
 ## Tests
 
@@ -46,9 +46,9 @@ Work not yet started for list-maintainer-app. Each group is ordered by rough pri
 
 - [ ] Pull the filter panel out of `App.component.tsx` into its own component.
 - [ ] Store the `SearchInput` timer in a `useRef` instead of state.
-- [ ] Rename `LoadBackupListButtonComponent.tsx` to `LoadBackupListButton.component.tsx` to match the convention.
+- [x] Rename `LoadBackupListButtonComponent.tsx` to `LoadBackupListButton.component.tsx` to match the convention.
 - [ ] Replace `alert`/`confirm` with in-app dialogs or messages.
-- [ ] Accessibility: the "consumed" checkbox on each row in `MediaItemRow.component.tsx` has no label.
-- [ ] Clean up `index.html` (the meta description says "created using create-react-app") and update the
+- [x] Accessibility: the "consumed" checkbox on each row in `MediaItemRow.component.tsx` has no label.
+- [x] Clean up `index.html` (the meta description says "created using create-react-app") and update the
       README's Node/pnpm versions to match `package.json` `engines`.
 - [ ] Align `tsconfig.json` with the build: `target` `es5` → `es2020`, `moduleResolution` `node` → `bundler`.

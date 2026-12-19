@@ -57,8 +57,8 @@ The project includes a GitHub Actions workflow that automatically builds and dep
 
 ### Prerequisites
 
-- Node.js (>=18.0.0)
-- pnpm (>=8.0.0)
+- Node.js 20, 22 or 24
+- pnpm (>=10.13.1)
 
 ### Getting Started
 
