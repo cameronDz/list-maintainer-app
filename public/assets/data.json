@@ -2,6 +2,33 @@
     {
         "author": "",
         "hasConsumed": false,
+        "id": "a47c4f9d-65d1-43b9-9d22-048ea313a02e",
+        "mediaFormat": "MOVIE__DVD",
+        "notes": "",
+        "priority": 0,
+        "title": "Pathfinder"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "4f2770f9-399b-4e9b-a62f-4eaca4c86644",
+        "mediaFormat": "MOVIE__DVD",
+        "notes": "",
+        "priority": 0,
+        "title": "Great Expectations"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
+        "id": "2bfa6da4-c845-4b57-b6f6-37d68bfb486c",
+        "mediaFormat": "MOVIE__DVD",
+        "notes": "The 25th Anniversary Special Edition",
+        "priority": 0,
+        "title": "Pumping Iron"
+    },
+    {
+        "author": "",
+        "hasConsumed": false,
         "id": "c2f6d858-47ca-46c1-a9f4-2c5c5bd13fdd",
         "mediaFormat": "VIDEO_GAME__PS2",
         "notes": "",
