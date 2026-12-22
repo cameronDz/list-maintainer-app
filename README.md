@@ -20,7 +20,7 @@ You will also see any lint errors in the console.
 
 ### `pnpm test`
 
-Launches the test runner in interactive watch mode.\
+Runs the tests once. Use `pnpm test:watch` for interactive watch mode.\
 See the [Vitest documentation](https://vitest.dev/) for more information.
 
 ### `pnpm build`
@@ -57,8 +57,8 @@ The project includes a GitHub Actions workflow that automatically builds and dep
 
 ### Prerequisites
 
-- Node.js (>=18.0.0)
-- pnpm (>=8.0.0)
+- Node.js 20, 22 or 24
+- pnpm (>=10.13.1)
 
 ### Getting Started
 
